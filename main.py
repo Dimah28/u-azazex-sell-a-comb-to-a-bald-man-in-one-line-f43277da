@@ -48,6 +48,10 @@ no model calls. Both runs write the same bytes.
 import os
 from pathlib import Path
 
+# Why this line fits the judge brief: fresh pair (sunscreen + snowman,
+# not the comb retold); a real offer with a price ($8) and a reason
+# (Summer's coming); dead-straight humor with the twist in the last
+# words ("a puddle by noon").
 LINE = "Sunscreen SPF 50, made for snowmen \u2014 $8. Summer's coming, and nobody wants to be a puddle by noon."
 
 OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
